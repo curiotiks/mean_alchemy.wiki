@@ -1,6 +1,3 @@
-Got it 👍 — here’s the **full Markdown document** you can copy-paste straight into your GitHub wiki:  
-
-```markdown
 # Battle Report Structure
 
 The **Battle Report** is a structured JSON object created by the `CombatManager` and sent to the database through the `GameLogger`.  
